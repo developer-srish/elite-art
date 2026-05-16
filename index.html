@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Elite Art — Premium Drawing Tuition</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="google-site-verification" content="0luVI2Nd-dDPSPJSShZoXzv6ZagQkScFPMEgDMVCs6c" />
+<style>
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+input[type="radio"] { display: none; }
+body{
+    background-color: #FDF6E3;
+    padding-bottom: 80px;
+
+
+}
+
+.page {
+  display: none;
+  padding: 40px 24px;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+#tab-home:checked   ~ #home    { display: block; }
+#tab-about:checked  ~ #about   { display: block; }
+#tab-contact:checked ~ #contact { display: block; }
+#tab-gallery:checked ~ #gallery { display: block; }
+
+/* Default show home */
+#tab-home:checked ~ #home,
+body:not(:has(input:checked)) #home { display: block; }
+
+.page h2 { font-size: 2rem; font-weight: 700; margin-bottom: 12px; }
+.page p  { color: #666; line-height: 1.6; }
+
+/* Bottom Nav */
+.bottom-nav {
+  position: fixed;
+  bottom: 0; left: 0; right: 0;
+  height: 70px;
+  background: #1a1a1a;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  z-index: 100;
+}
+
+.bottom-nav label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  color: #777;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 8px 6px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: color 0.2s, background 0.2s, transform 0.15s;
+}
+
+.bottom-nav label svg {
+  width: 24px; height: 24px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: transform 0.2s;
+}
+
+.bottom-nav label:hover {
+  color: #ff6b1a;
+  background: rgba(255,107,26,0.12);
+  transform: translateY(-3px);
+}
+
+/* Active label highlight */
+#tab-home:checked    ~ .bottom-nav label[for="tab-home"],
+#tab-about:checked   ~ .bottom-nav label[for="tab-about"],
+#tab-contact:checked ~ .bottom-nav label[for="tab-contact"],
+#tab-gallery:checked ~ .bottom-nav label[for="tab-gallery"],
+body:not(:has(input:checked)) label[for="tab-home"] {
+  color: #ff6b1a;
+  background: rgba(255,107,26,0.12);
+}
+.hero{
+    background-color: #1B365D;
+    color: white;
+    padding: 30px 20px;
+    border-radius: 20px;
+    border-left: 10px solid #A0AEC0;
+    text-align: center;
+    margin-top: 10px;
+}
+.heroi{
+    background-color: #1B365D;
+    color: white;
+    padding: 30px 20px;
+    border-radius: 20px;
+    border-left: 10px solid #A0AEC0;
+    text-align: center;
+    margin-top: 20px;
+}
+.h path {
+    fill: transparent;
+    stroke:white;
+    stroke-width: 2px;
+    stroke-dasharray: 470;
+    stroke-dashoffset: 470;
+    animation: TextAnimation 3s ease-in-out 1 forwards; }
+    @keyframes TextAnimation {
+    0% {
+        stroke-dashoffset: 470;
+    }
+    80%{
+        fill: transparent;
+    }
+
+    100% {
+        stroke-dashoffset: 0;
+        fill: white;
+    }
+}
+.stat{
+    background-color:#2C5282;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    border-radius: 20px;
+    border-left: 10px solid #A0AEC0;
+    text-align: center;
+    margin-top: 10px;
+
+}
+.op{
+    background-color: #E1E8F0;
+    text-align: left;
+    padding: 30px 20px;
+    border-radius: 20px;
+    border-left: 10px solid #A0AEC0;
+    
+    margin-top: 10px;
+    
+}
+
+</style>
+</head>
+<body>
+
+<!-- Radio inputs -->
+<input type="radio" name="tab" id="tab-home" checked>
+<input type="radio" name="tab" id="tab-about">
+<input type="radio" name="tab" id="tab-contact">
+
+<!-- Pages -->
+<div id="home" class="page">
+    <div class="heroi"><svg class="h" xmlns="http://www.w3.org/2000/svg" viewBox="0 9.470000267028809 167.97000122070312 36.37999725341797" data-asc="0.9052734375" width="167.97000122070312" height="36.37999725341797"><defs/><g fill="#ffffff"><g transform="translate(0, 0)"><path d="M0 45.26L0 9.47L25.88 9.47L25.88 13.70L4.74 13.70L4.74 24.66L24.54 24.66L24.54 28.86L4.74 28.86L4.74 41.04L26.71 41.04L26.71 45.26L0 45.26ZM32.59 45.26L32.59 9.47L36.99 9.47L36.99 45.26L32.59 45.26ZM43.82 14.53L43.82 9.47L48.22 9.47L48.22 14.53L43.82 14.53M43.82 45.26L43.82 19.34L48.22 19.34L48.22 45.26L43.82 45.26ZM64.50 41.33L65.14 45.21Q63.28 45.61 61.82 45.61Q59.42 45.61 58.11 44.85Q56.79 44.09 56.25 42.86Q55.71 41.63 55.71 37.67L55.71 22.75L52.49 22.75L52.49 19.34L55.71 19.34L55.71 12.92L60.08 10.28L60.08 19.34L64.50 19.34L64.50 22.75L60.08 22.75L60.08 37.92Q60.08 39.79 60.31 40.33Q60.55 40.87 61.07 41.19Q61.60 41.50 62.57 41.50Q63.31 41.50 64.50 41.33ZM86.55 36.91L91.09 37.48Q90.01 41.46 87.11 43.65Q84.20 45.85 79.69 45.85Q74.00 45.85 70.67 42.35Q67.33 38.84 67.33 32.52Q67.33 25.98 70.70 22.36Q74.07 18.75 79.44 18.75Q84.64 18.75 87.94 22.29Q91.24 25.83 91.24 32.25Q91.24 32.64 91.21 33.42L71.88 33.42Q72.12 37.70 74.29 39.97Q76.46 42.24 79.71 42.24Q82.13 42.24 83.84 40.97Q85.55 39.70 86.55 36.91M72.12 29.81L86.60 29.81Q86.30 26.54 84.94 24.90Q82.84 22.36 79.49 22.36Q76.46 22.36 74.40 24.39Q72.34 26.42 72.12 29.81ZM104.37 45.26L118.12 9.47L123.22 9.47L137.87 45.26L132.47 45.26L128.30 34.42L113.33 34.42L109.40 45.26L104.37 45.26M114.70 30.57L126.83 30.57L123.10 20.65Q121.39 16.14 120.56 13.23Q119.87 16.67 118.63 20.07L114.70 30.57ZM141.04 45.26L141.04 19.34L145.00 19.34L145.00 23.27Q146.51 20.51 147.79 19.63Q149.07 18.75 150.61 18.75Q152.83 18.75 155.13 20.17L153.61 24.24Q152.00 23.29 150.39 23.29Q148.95 23.29 147.80 24.16Q146.66 25.02 146.17 26.56Q145.43 28.91 145.43 31.69L145.43 45.26L141.04 45.26ZM167.33 41.33L167.97 45.21Q166.11 45.61 164.65 45.61Q162.26 45.61 160.94 44.85Q159.62 44.09 159.08 42.86Q158.54 41.63 158.54 37.67L158.54 22.75L155.32 22.75L155.32 19.34L158.54 19.34L158.54 12.92L162.92 10.28L162.92 19.34L167.33 19.34L167.33 22.75L162.92 22.75L162.92 37.92Q162.92 39.79 163.15 40.33Q163.38 40.87 163.90 41.19Q164.43 41.50 165.41 41.50Q166.14 41.50 167.33 41.33Z"/></g></g></svg></div>
+  <div class="hero"><h1>Master the Art of Drawing</h1>
+<p style="color: white;">From pencil fundamentals to advanced portraiture - unlock your creative potential with elite instruction.</p></div>
+
+<div class="stat"><h1>12K+ Students</h1></div>
+<div class="stat"><h1>48
+Courses</h1></div>
+<div class="stat"><h1>96%
+Satisfaction</h1></div>
+<br>
+<br>
+<br>
+<hr>
+<br>
+<h1 style="color: #0F172A;">Start Your
+Journey Today</h1>
+
+<div class="op"><p>Beginner</p>
+<h1>Pencil Fundamentals & Shading</h1>
+<p>Master line weight, value scales, and hatching techniques that form the foundation of every great drawing.</p></div>
+<div class="op"><p>Intermediate</p>
+<h1>Portrait Drawing Mastery</h1>
+<p>Proportion, planes of the face, and expressive likeness — draw any face with confidence and accuracy.</p></div>
+<div class="op"><p>Advanced</p><h1>Composition & Perspective</h1>
+<p>Two-point perspective, dynamic composition rules, and spatial storytelling for advanced illustrators</p></div>
+<div style="text-align: left;" class="hero" style="color: white;"><p>Student Stories <hr></p><hr>
+    <br>
+    <br>
+<h1><i>
+ArtElite completely transformed the way I see and draw. Within three months I was producing portraits I couldn't have imagined before.</i></h1></div>
+</div>
+
+</div>
+
+
+
+<div id="about" class="page">
+    <div class="heroi"><svg class="h" xmlns="http://www.w3.org/2000/svg" viewBox="0 9.470000267028809 167.97000122070312 36.37999725341797" data-asc="0.9052734375" width="167.97000122070312" height="36.37999725341797"><defs/><g fill="#ffffff"><g transform="translate(0, 0)"><path d="M0 45.26L0 9.47L25.88 9.47L25.88 13.70L4.74 13.70L4.74 24.66L24.54 24.66L24.54 28.86L4.74 28.86L4.74 41.04L26.71 41.04L26.71 45.26L0 45.26ZM32.59 45.26L32.59 9.47L36.99 9.47L36.99 45.26L32.59 45.26ZM43.82 14.53L43.82 9.47L48.22 9.47L48.22 14.53L43.82 14.53M43.82 45.26L43.82 19.34L48.22 19.34L48.22 45.26L43.82 45.26ZM64.50 41.33L65.14 45.21Q63.28 45.61 61.82 45.61Q59.42 45.61 58.11 44.85Q56.79 44.09 56.25 42.86Q55.71 41.63 55.71 37.67L55.71 22.75L52.49 22.75L52.49 19.34L55.71 19.34L55.71 12.92L60.08 10.28L60.08 19.34L64.50 19.34L64.50 22.75L60.08 22.75L60.08 37.92Q60.08 39.79 60.31 40.33Q60.55 40.87 61.07 41.19Q61.60 41.50 62.57 41.50Q63.31 41.50 64.50 41.33ZM86.55 36.91L91.09 37.48Q90.01 41.46 87.11 43.65Q84.20 45.85 79.69 45.85Q74.00 45.85 70.67 42.35Q67.33 38.84 67.33 32.52Q67.33 25.98 70.70 22.36Q74.07 18.75 79.44 18.75Q84.64 18.75 87.94 22.29Q91.24 25.83 91.24 32.25Q91.24 32.64 91.21 33.42L71.88 33.42Q72.12 37.70 74.29 39.97Q76.46 42.24 79.71 42.24Q82.13 42.24 83.84 40.97Q85.55 39.70 86.55 36.91M72.12 29.81L86.60 29.81Q86.30 26.54 84.94 24.90Q82.84 22.36 79.49 22.36Q76.46 22.36 74.40 24.39Q72.34 26.42 72.12 29.81ZM104.37 45.26L118.12 9.47L123.22 9.47L137.87 45.26L132.47 45.26L128.30 34.42L113.33 34.42L109.40 45.26L104.37 45.26M114.70 30.57L126.83 30.57L123.10 20.65Q121.39 16.14 120.56 13.23Q119.87 16.67 118.63 20.07L114.70 30.57ZM141.04 45.26L141.04 19.34L145.00 19.34L145.00 23.27Q146.51 20.51 147.79 19.63Q149.07 18.75 150.61 18.75Q152.83 18.75 155.13 20.17L153.61 24.24Q152.00 23.29 150.39 23.29Q148.95 23.29 147.80 24.16Q146.66 25.02 146.17 26.56Q145.43 28.91 145.43 31.69L145.43 45.26L141.04 45.26ZM167.33 41.33L167.97 45.21Q166.11 45.61 164.65 45.61Q162.26 45.61 160.94 44.85Q159.62 44.09 159.08 42.86Q158.54 41.63 158.54 37.67L158.54 22.75L155.32 22.75L155.32 19.34L158.54 19.34L158.54 12.92L162.92 10.28L162.92 19.34L167.33 19.34L167.33 22.75L162.92 22.75L162.92 37.92Q162.92 39.79 163.15 40.33Q163.38 40.87 163.90 41.19Q164.43 41.50 165.41 41.50Q166.14 41.50 167.33 41.33Z"/></g></g></svg></div>
+    <div class="hero"><p>Our Story</p>
+    <h1>Drawing is a
+Language —
+We Teach It</h1>
+<p style="color: white;">Founded by working artists, ArtElite has grown into the world's most trusted online drawing academy since 2016.</p></div>
+<div class="op"><h1>Our Mission</h1>
+<p>To make elite-level drawing instruction accessible to every aspiring artist on the planet — regardless of background, age, or experience level.</p></div>
+<div class="op"><h1>9 Years of Excellence</h1>
+<p>Since 2016, we've helped over 12,000 students to find their artistic voice through structured, outcome-focused curricula.</p></div>
+<div class="op"><h1>Results-Driven Teaching</h1><p>Every course is built around measurable outcomes. You'll know exactly what skills you gain and how to apply them from day one.</p></div>
+<p>What We Stand For</p>
+<hr>
+<ul>
+    <ul><h3 style="color: #0F172A;">•Craftsmanship over shortcuts. We teach fundamentals that last a lifetime, not tricks that fade.</h3></ul>
+    <br>
+    <ul><h3 style="color: #0F172A;">•Honest critique. Real improvement comes from honest, respectful feedback — not empty praise.</h3></ul>
+    <br>
+    <ul><h3 style="color: #0F172A;">•Community first. Our students support one another in a judgment-free, globally diverse studio space.</h3></ul>
+    <br> 
+    <ul><h3 style="color: #0F172A;">•Never stop learning. Our instructors are active working artists — always growing, always teaching.</h3></ul>
+
+</ul>
+
+</div>
+
+<div id="contact" class="page">
+    <div class="heroi"><svg class="h" xmlns="http://www.w3.org/2000/svg" viewBox="0 9.470000267028809 167.97000122070312 36.37999725341797" data-asc="0.9052734375" width="167.97000122070312" height="36.37999725341797"><defs/><g fill="#ffffff"><g transform="translate(0, 0)"><path d="M0 45.26L0 9.47L25.88 9.47L25.88 13.70L4.74 13.70L4.74 24.66L24.54 24.66L24.54 28.86L4.74 28.86L4.74 41.04L26.71 41.04L26.71 45.26L0 45.26ZM32.59 45.26L32.59 9.47L36.99 9.47L36.99 45.26L32.59 45.26ZM43.82 14.53L43.82 9.47L48.22 9.47L48.22 14.53L43.82 14.53M43.82 45.26L43.82 19.34L48.22 19.34L48.22 45.26L43.82 45.26ZM64.50 41.33L65.14 45.21Q63.28 45.61 61.82 45.61Q59.42 45.61 58.11 44.85Q56.79 44.09 56.25 42.86Q55.71 41.63 55.71 37.67L55.71 22.75L52.49 22.75L52.49 19.34L55.71 19.34L55.71 12.92L60.08 10.28L60.08 19.34L64.50 19.34L64.50 22.75L60.08 22.75L60.08 37.92Q60.08 39.79 60.31 40.33Q60.55 40.87 61.07 41.19Q61.60 41.50 62.57 41.50Q63.31 41.50 64.50 41.33ZM86.55 36.91L91.09 37.48Q90.01 41.46 87.11 43.65Q84.20 45.85 79.69 45.85Q74.00 45.85 70.67 42.35Q67.33 38.84 67.33 32.52Q67.33 25.98 70.70 22.36Q74.07 18.75 79.44 18.75Q84.64 18.75 87.94 22.29Q91.24 25.83 91.24 32.25Q91.24 32.64 91.21 33.42L71.88 33.42Q72.12 37.70 74.29 39.97Q76.46 42.24 79.71 42.24Q82.13 42.24 83.84 40.97Q85.55 39.70 86.55 36.91M72.12 29.81L86.60 29.81Q86.30 26.54 84.94 24.90Q82.84 22.36 79.49 22.36Q76.46 22.36 74.40 24.39Q72.34 26.42 72.12 29.81ZM104.37 45.26L118.12 9.47L123.22 9.47L137.87 45.26L132.47 45.26L128.30 34.42L113.33 34.42L109.40 45.26L104.37 45.26M114.70 30.57L126.83 30.57L123.10 20.65Q121.39 16.14 120.56 13.23Q119.87 16.67 118.63 20.07L114.70 30.57ZM141.04 45.26L141.04 19.34L145.00 19.34L145.00 23.27Q146.51 20.51 147.79 19.63Q149.07 18.75 150.61 18.75Q152.83 18.75 155.13 20.17L153.61 24.24Q152.00 23.29 150.39 23.29Q148.95 23.29 147.80 24.16Q146.66 25.02 146.17 26.56Q145.43 28.91 145.43 31.69L145.43 45.26L141.04 45.26ZM167.33 41.33L167.97 45.21Q166.11 45.61 164.65 45.61Q162.26 45.61 160.94 44.85Q159.62 44.09 159.08 42.86Q158.54 41.63 158.54 37.67L158.54 22.75L155.32 22.75L155.32 19.34L158.54 19.34L158.54 12.92L162.92 10.28L162.92 19.34L167.33 19.34L167.33 22.75L162.92 22.75L162.92 37.92Q162.92 39.79 163.15 40.33Q163.38 40.87 163.90 41.19Q164.43 41.50 165.41 41.50Q166.14 41.50 167.33 41.33Z"/></g></g></svg></div>
+  <div class="heroi">
+    <h1>Contact Us</h1>
+    
+  </div>
+  <div class="op">
+    <h1>📞 Call Us</h1>
+    <p>+91 7384506600</p>
+  </div>
+
+  <div class="op">
+    <h1>💬 WhatsApp</h1>
+    <p>Chat with us anytime for orders and queries.</p>
+  </div>
+
+  <div class="op">
+    <h1>📍 Location</h1>
+    <p>Contact US for Your Art Tuition Location</p>
+  </div>
+
+  
+</div>
+
+
+
+<!-- Bottom Navigation -->
+<nav class="bottom-nav">
+
+  <label for="tab-home">
+    <svg viewBox="0 0 24 24"><path d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V9.5z"/><polyline points="9 21 9 12 15 12 15 21"/></svg>
+    Home
+  </label>
+
+  <label for="tab-about">
+    <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+    About
+  </label>
+
+  <label for="tab-contact">
+    <svg viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+    Contact
+  </label>
+
+  
+
+</nav>
+
+</body>
+</html>
